@@ -3,6 +3,8 @@
 京都市伏見区の鈑金塗装・車検整備会社「株式会社ボディーショップツダ」の公式ホームページです。
 ビルド不要の静的サイト（HTML / CSS / 素のJavaScript のみ）で、Cloudflare Pages にデプロイしています。
 
+**公開URL： https://bstuda-site.pages.dev/**
+
 ## ファイル構成
 
 ```
